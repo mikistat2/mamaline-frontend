@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (max-width: 1023px) {
+    html {
+      font-size: 17px;
+      scrollbar-width: none;
+    }
+
+    body {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    * {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    *::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+      display: none;
+    }
+
+    .text-xs {
+      font-size: 0.8rem;
+      line-height: 1.2rem;
+    }
+
+    .text-sm {
+      font-size: 0.9rem;
+      line-height: 1.35rem;
+    }
+
+    .text-\[8px\] {
+      font-size: 10px !important;
+    }
+
+    .text-\[9px\] {
+      font-size: 11px !important;
+    }
+
+    .text-\[10px\] {
+      font-size: 12px !important;
+    }
+  }
+
+  body {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .scrollbar-none {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+@media (min-width: 1024px) {
+  .web-pro {
+    font-family: 'Manrope', 'Nunito', system-ui, sans-serif;
+    background: radial-gradient(circle at 12% 14%, rgba(125, 211, 252, 0.18) 0%, transparent 33%),
+      radial-gradient(circle at 88% 12%, rgba(244, 114, 182, 0.18) 0%, transparent 31%),
+      linear-gradient(165deg, #070f1f 0%, #0f1a33 48%, #131f3d 100%);
+  }
+
+  .web-pro .web-pro-title {
+    font-family: 'Fraunces', 'Playfair Display', serif;
+    letter-spacing: -0.01em;
+  }
+
+  .web-pro-card {
+    border: 1px solid rgba(125, 211, 252, 0.22);
+    background: linear-gradient(155deg, rgba(15, 30, 55, 0.9), rgba(24, 35, 66, 0.92));
+    box-shadow: 0 20px 42px -26px rgba(2, 8, 23, 0.72);
+  }
+
+  .web-status-card {
+    border: 1px solid transparent;
+    box-shadow: 0 14px 30px -24px rgba(15, 23, 42, 0.45);
+  }
+
+  .web-status-appointments {
+    background: linear-gradient(160deg, rgba(56, 189, 248, 0.18), rgba(59, 130, 246, 0.16));
+    border-color: rgba(125, 211, 252, 0.55);
+    color: #bae6fd;
+  }
+
+  .web-status-medications {
+    background: linear-gradient(160deg, rgba(22, 163, 74, 0.2), rgba(45, 212, 191, 0.16));
+    border-color: rgba(45, 212, 191, 0.48);
+    color: #a7f3d0;
+  }
+
+  .web-status-map {
+    background: linear-gradient(160deg, rgba(125, 211, 252, 0.14), rgba(244, 114, 182, 0.2));
+    border-color: rgba(244, 114, 182, 0.45);
+    color: #fbcfe8;
+  }
+
+  .web-status-chat {
+    background: linear-gradient(160deg, rgba(59, 130, 246, 0.16), rgba(236, 72, 153, 0.22));
+    border-color: rgba(236, 72, 153, 0.48);
+    color: #f9a8d4;
+  }
+}

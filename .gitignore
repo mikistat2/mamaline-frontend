@@ -1,0 +1,53 @@
+Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Production build
+build/
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# MacOS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# Vite specific
+vite.config.ts.timestamp-*
+
+# Next.js (if you ever mix)
+.next/
+out/
+
+# Misc
+*.log

@@ -1,0 +1,42 @@
+{
+  "appId": "et.antenatal.care",
+  "appName": "MamaLine",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": ["badge", "sound", "alert"]
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#c026d3",
+      "sound": "beep.wav"
+    },
+    "Geolocation": {
+      "permissions": {
+        "location": "whenInUse"
+      }
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#c026d3",
+      "showSpinner": false
+    }
+  },
+  "android": {
+    "minSdkVersion": 23,
+    "targetSdkVersion": 33,
+    "compileSdkVersion": 33,
+    "buildToolsVersion": "33.0.0",
+    "allowMixedContent": true,
+    "captureInput": true
+  },
+  "ios": {
+    "minVersion": "14.0",
+    "backgroundColor": "#c026d3"
+  }
+}
