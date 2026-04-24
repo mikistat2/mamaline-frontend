@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API_BASE = import.meta.env.VITE_API_URL || '/api';
-const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true';
+const DEMO_MODE = true; // Force demo mode for Vercel demo
 
 // ─── Axios instance ────────────────────────────────────────────────────────────
 const realApi = axios.create({
@@ -257,7 +257,7 @@ const demoAuthService = {
   },
 };
 
-export const authService = DEMO_MODE ? demoAuthService : realAuthService;
+export const authService = demoAuthService; // Always use demoAuthService for demo
 
 // ─── Pregnancy Services ────────────────────────────────────────────────────────
 const realPregnancyService = {
